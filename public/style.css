@@ -61,6 +61,8 @@ input {
 
 input::placeholder { color: #d8a1bd; }
 
+input:hover { border-color: #f472b6; }
+
 input:focus {
   outline: none;
   border-color: #ec4899;
