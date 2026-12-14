@@ -40,7 +40,7 @@ function renderPage({ values = {}, result = null, error = null } = {}) {
     <form action="/calculate-bmi" method="POST" id="bmi-form" novalidate>
       <label for="weight">Weight (kg)</label>
       <input type="number" id="weight" name="weight" step="any" min="0"
-             placeholder="e.g. 65" value="${weight}" required>
+             placeholder="e.g. 65" value="${weight}" required autofocus>
 
       <label for="height">Height (cm)</label>
       <input type="number" id="height" name="height" step="any" min="0"
