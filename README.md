@@ -16,6 +16,15 @@ npm start
 
 Open http://localhost:3000 in the browser.
 
+For development you can use npm run dev. It restarts the server when you save a file.
+
+## Technologies
+
+- Node.js
+- Express
+- HTML
+- CSS
+
 ## Project structure
 
 ```
